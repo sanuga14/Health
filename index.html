@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Suva Plus - Health Website</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Segoe UI',sans-serif}
+body{background:#f0f9f7;color:#1a2e2a}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 5%;background:#fff;position:sticky;top:0;box-shadow:0 2px 15px rgba(0,0,0,.07);z-index:10}
+.logo{font-size:24px;font-weight:900;color:#00a884}
+.logo span{color:#ff6b35}
+nav a{text-decoration:none;color:#333;font-weight:600;font-size:14px;margin-left:18px}
+.btn{background:#00a884;color:#fff!important;padding:10px 20px;border-radius:50px}
+.hero{display:flex;flex-wrap:wrap;align-items:center;gap:30px;padding:50px 5%;background:linear-gradient(135deg,#e0f7f1,#fff)}
+.hero-text{flex:1;min-width:280px}
+.hero-text h1{font-size:42px;line-height:1.1}
+.hero-text h1 span{color:#00a884}
+.hero-text p{margin:18px 0;color:#555;line-height:1.6}
+.hero-img{flex:1;min-width:280px;text-align:center;font-size:120px;background:#fff;border-radius:30px;padding:40px;box-shadow:0 20px 40px rgba(0,168,132,.15)}
+.section{padding:50px 5%;text-align:center}
+.section h2{font-size:30px;margin-bottom:8px}
+.cards{display:flex;flex-wrap:wrap;gap:20px;justify-content:center;margin-top:30px}
+.card{background:#fff;padding:28px;border-radius:20px;width:300px;text-align:left;box-shadow:0 10px 25px rgba(0,0,0,.06)}
+.card .icon{font-size:40px;margin-bottom:12px}
+.card h3{margin-bottom:8px}
+.card p{color:#666;font-size:14px;line-height:1.5}
+.doctors{background:#fff}
+.doc{display:inline-block;background:#f8fffe;border:2px solid #e0f7f1;padding:22px;border-radius:20px;width:260px;margin:10px}
+.doc .avatar{font-size:60px}
+.doc h3{margin:10px 0 4px}
+.doc p{color:#00a884;font-weight:700;font-size:13px}
+.form-box{max-width:500px;margin:30px auto;background:#fff;padding:30px;border-radius:25px;text-align:left;box-shadow:0 15px 35px rgba(0,0,0,.08)}
+input,select,textarea{width:100%;padding:13px;margin:8px 0 14px;border:1.5px solid #ddd;border-radius:12px;outline:none;font-size:15px}
+input:focus{border-color:#00a884}
+button{width:100%;padding:15px;background:#00a884;color:#fff;border:none;border-radius:12px;font-size:16px;font-weight:800;cursor:pointer}
+footer{background:#0d2b26;color:#fff;padding:30px 5%;text-align:center}
+footer p{opacity:.7;font-size:13px;margin-top:8px}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="logo">Suva<span>Plus+</span></div>
+  <div>
+    <a href="#services">සේවා</a>
+    <a href="#doctors">දොස්තරලා</a>
+    <a href="#book" class="btn">Book කරන්න</a>
+  </div>
+</nav>
+
+<div class="hero">
+  <div class="hero-text">
+    <p style="color:#00a884;font-weight:800">🏥 ඔයාගේ සෞඛ්‍යය, අපේ වගකීම</p>
+    <h1>නිරෝගී <span>ජීවිතයකට</span><br>පළමු පියවර</h1>
+    <p>දැන් ගෙදර ඉදන්ම Doctor කෙනෙක් Book කරන්න පුළුවන්. Heart, Dental, Eye - හැමදේම එකම තැනකින්.</p>
+    <a href="#book" class="btn" style="display:inline-block;text-decoration:none;padding:14px 28px">📅 දැන් Book කරන්න</a>
+  </div>
+  <div class="hero-img">👨‍⚕️🩺<br><span style="font-size:18px;color:#00a884;font-weight:800">24/7 Open</span></div>
+</div>
+
+<div class="section" id="services">
+  <h2>අපේ සේවාවන්</h2>
+  <p style="color:#666">ඔයාට ඕනේ කරන හැම Health සේවාවක්ම</p>
+  <div class="cards">
+    <div class="card"><div class="icon">❤️</div><h3>Heart Checkup</h3><p>හදවතේ සෞඛ්‍යය පරීක්ෂා කරගන්න ECG, Blood Pressure සම්පූර්ණයෙන්ම.</p><b style="color:#00a884">Rs. 2,500/=</b></div>
+    <div class="card"><div class="icon">🦷</div><h3>Dental Care</h3><p>දත් කැක්කුම, දත් සුද්ද කිරීම සහ දත් දැමීම - වේදනාවක් නැතුව.</p><b style="color:#00a884">Rs. 1,500/=</b></div>
+    <div class="card"><div class="icon">👁️</div><h3>Eye Test</h3><p>ඇස් පෙනීම පරීක්ෂා කරලා කණ්නාඩි ගන්නත් මෙතනින්ම පුළුවන්.</p><b style="color:#00a884">Free!</b></div>
+  </div>
+</div>
+
+<div class="section doctors" id="doctors">
+  <h2>අපේ දොස්තරලා</h2>
+  <div style="margin-top:20px">
+    <div class="doc"><div class="avatar">👩‍⚕️</div><h3>Dr. Nethmi Perera</h3><p>MBBS - General Doctor</p><p style="color:#333;font-weight:400;font-size:14px;margin-top:8px">⭐ 4.9 | අවුරුදු 10+ පළපුරුදු</p></div>
+    <div class="doc"><div class="avatar">👨‍⚕️</div><h3>Dr. Kasun Silva</h3><p>Heart Specialist</p><p style="color:#333;font-weight:400;font-size:14px;margin-top:8px">⭐ 5.0 | අවුරුදු 12+ පළපුරුදු</p></div>
+  </div>
+</div>
+
+<div class="section" id="book">
+  <h2>Doctor Book කරන්න</h2>
+  <p style="color:#666">Form එක පුරවන්න, අපි ඔයාට Call කරනවා</p>
+  <div class="form-box">
+    <label>ඔයාගේ නම</label>
+    <input type="text" id="name" placeholder="උදා: Sadun">
+    <label>Phone Number</label>
+    <input type="tel" placeholder="07X XXX XXXX">
+    <label>මොකක්ද ඕනේ?</label>
+    <select><option>General Checkup</option><option>Heart Checkup</option><option>Dental</option><option>Eye Test</option></select>
+    <label>දවස</label>
+    <input type="date">
+    <button onclick="book()">✅ Book කරන්න</button>
+    <p id="msg" style="text-align:center;margin-top:12px;color:#00a884;font-weight:700"></p>
+  </div>
+</div>
+
+<footer>
+  <div style="font-size:22px;font-weight:900">SuvaPlus+</div>
+  <p>Colombo | Kandy | Galle - ලංකාව පුරාම</p>
+  <p>Made with ❤️ by You</p>
+</footer>
+
+<script>
+function book(){
+  let n = document.getElementById('name').value;
+  if(!n){ alert('නම දාන්න!'); return; }
+  document.getElementById('msg').innerText = 'ස්තූතියි ' + n + '! ඔයාගේ Booking එක හරි! අපි Call කරනවා.';
+}
+</script>
+</body>
+</html>
